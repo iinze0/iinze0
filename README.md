@@ -1,18 +1,24 @@
 <div align="center">
 
-<a href="https://github.com/brazyqueso">
+<a href="https://github.com/iinze0">
   <img src="https://raw.githubusercontent.com/iinze0/iinze0/main/assets/iinze0-banner.svg?v=5" width="100%" alt="iinze0" />
 </a>
 
-**Windows tools · Kali tooling · ESP32 handhelds · Finland**
+**Windows tools · Kali tooling · ESP32 handhelds · Keylab · Finland**
 
 Own tools, plus a station built with [Pakun](https://github.com/brazyqueso).
 
-[iinze0.github.io](https://iinze0.github.io/)
+[iinze0.github.io](https://iinze0.github.io/) · [Keylab](https://iinze0.github.io/keylab/)
 
 </div>
 
 ---
+
+### Keylab
+
+| Project | What it is |
+|:--------|:-----------|
+| **[Keylab](https://github.com/iinze0/keylab)** | Browser configurator for Attack Shark, Akko, Epomaker and other ROYUAN keyboards. Remap keys, RGB, macros, actuation. Live at [iinze0.github.io/keylab](https://iinze0.github.io/keylab/). |
 
 ### Hardware
 
