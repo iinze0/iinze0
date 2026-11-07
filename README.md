@@ -6,6 +6,8 @@
 
 [![Website](https://img.shields.io/badge/Website-iinze0.github.io-0F0F0F?style=flat-square&logo=githubpages&logoColor=white)](https://iinze0.github.io)
 [![Keylab](https://img.shields.io/badge/Keylab-Live-0F0F0F?style=flat-square)](https://iinze0.github.io/keylab/)
+[![LocalPDF](https://img.shields.io/badge/LocalPDF-Live-0F0F0F?style=flat-square)](https://iinze0.github.io/localpdf/)
+[![WaveCalc](https://img.shields.io/badge/WaveCalc-Live-0F0F0F?style=flat-square)](https://iinze0.github.io/wavecalc/)
 [![Location](https://img.shields.io/badge/Location-Finland-0F0F0F?style=flat-square)](https://github.com/iinze0)
 
 </div>
@@ -28,8 +30,8 @@ I build focused, usable tools — Windows utilities, Kali packages, keyboard con
 | Project | Description |
 |:--------|:------------|
 | **[Keylab](https://github.com/iinze0/keylab)** | Browser configurator for Attack Shark, Akko, Epomaker and other ROYUAN keyboards. Live at [iinze0.github.io/keylab](https://iinze0.github.io/keylab/). |
-| **[LocalPDF](https://github.com/iinze0/localpdf)** | Privacy-first PDF tools (merge, split, rotate) that run entirely in the browser. No uploads. |
-| **[WaveCalc](https://github.com/iinze0/wavecalc)** | Local antenna length & frequency calculator for Sub-GHz, Wi-Fi, and common RF bands. |
+| **[LocalPDF](https://github.com/iinze0/localpdf)** | Privacy-first PDF tools (merge, split, rotate). Live: [iinze0.github.io/localpdf](https://iinze0.github.io/localpdf/) |
+| **[WaveCalc](https://github.com/iinze0/wavecalc)** | Local antenna length & frequency calculator for Sub-GHz / RF. Live: [iinze0.github.io/wavecalc](https://iinze0.github.io/wavecalc/) |
 | **[t-embed-cc1101-guide](https://github.com/iinze0/t-embed-cc1101-guide)** | Complete install, multi-firmware, update, and antenna guide for LilyGO T-Embed CC1101 / Plus. |
 | **[Apex](https://github.com/iinze0/Apex)** | Tiered Windows optimizer. Safe by default with Advanced/Extreme modes, restore points, and selective rollback. |
 | **[ACS](https://github.com/iinze0/ACS)** | Air Crack Station — terminal menu for authorized wireless lab work. Built with [Pakun](https://github.com/brazyqueso). |
@@ -43,10 +45,10 @@ I build focused, usable tools — Windows utilities, Kali packages, keyboard con
 
 | Project | Description |
 |:--------|:------------|
-| [LocalPDF](https://github.com/iinze0/localpdf) | Merge, split, and rotate PDFs entirely in the browser. No accounts or uploads. |
-| [WaveCalc](https://github.com/iinze0/wavecalc) | Clean antenna length and frequency calculator for Sub-GHz / RF work. |
-| [Keylab](https://github.com/iinze0/keylab) | Browser configurator for ROYUAN keyboards (remap, RGB, macros, actuation). |
-| [wootility-style-keyboard-config](https://github.com/iinze0/wootility-style-keyboard-config) | Wootility-style web UI prototype for ROYUAN / sharkfin keyboards. |
+| [LocalPDF](https://github.com/iinze0/localpdf) | Merge, split, and rotate PDFs entirely in the browser. [Live](https://iinze0.github.io/localpdf/) |
+| [WaveCalc](https://github.com/iinze0/wavecalc) | Clean antenna length and frequency calculator for Sub-GHz / RF work. [Live](https://iinze0.github.io/wavecalc/) |
+| [Keylab](https://github.com/iinze0/keylab) | Browser configurator for ROYUAN keyboards (remap, RGB, macros, actuation). [Live](https://iinze0.github.io/keylab/) |
+| [wootility-style-keyboard-config](https://github.com/iinze0/wootility-style-keyboard-config) | Wootility-style web UI prototype for ROYUAN / sharkfin keyboards. [Live](https://iinze0.github.io/wootility-style-keyboard-config/) |
 
 </details>
 
@@ -121,6 +123,6 @@ Windows utilities · Kali packaging · ESP32 / Sub-GHz · Keyboard configurators
 
 [![GitHub Stats](https://github-readme-stats.vercel.app/api?username=iinze0&show_icons=true&theme=transparent&hide_border=true&title_color=0F0F0F&icon_color=0F0F0F&text_color=333333&bg_color=00000000)](https://github.com/iinze0)
 
-**[iinze0.github.io](https://iinze0.github.io)** · **[Keylab](https://iinze0.github.io/keylab/)**
+**[iinze0.github.io](https://iinze0.github.io)** · **[Keylab](https://iinze0.github.io/keylab/)** · **[LocalPDF](https://iinze0.github.io/localpdf/)** · **[WaveCalc](https://iinze0.github.io/wavecalc/)**
 
 </div>
