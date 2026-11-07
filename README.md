@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/iinze0/iinze0/main/assets/iinze0-banner.svg?v=5" width="100%" alt="iinze0" />
 
-### Building practical tools for Windows, Kali, and hardware
+### Building practical tools for Windows, Kali, hardware, and the browser
 
 [![Website](https://img.shields.io/badge/Website-iinze0.github.io-0F0F0F?style=flat-square&logo=githubpages&logoColor=white)](https://iinze0.github.io)
 [![Keylab](https://img.shields.io/badge/Keylab-Live-0F0F0F?style=flat-square)](https://iinze0.github.io/keylab/)
@@ -12,13 +12,14 @@
 
 ---
 
-I build focused, usable tools — Windows utilities, Kali packages, keyboard configurators, and hardware guides. Some projects are solo; others are collaborations (notably ACS with [Pakun](https://github.com/brazyqueso)).
+I build focused, usable tools — Windows utilities, Kali packages, keyboard configurators, hardware guides, and privacy-first browser tools. Some projects are solo; others are collaborations (notably ACS with [Pakun](https://github.com/brazyqueso)).
 
 **Focus areas**
 - Windows system utilities & optimizers
 - Kali / security tooling (authorized lab use)
-- ESP32 / T-Embed hardware & firmware guides
-- Browser-based hardware configurators (Keylab)
+- ESP32 / T-Embed hardware & RF guides
+- Browser-based tools (Keylab, PDF, antenna calculator)
+- AI agent skills
 
 ---
 
@@ -27,14 +28,38 @@ I build focused, usable tools — Windows utilities, Kali packages, keyboard con
 | Project | Description |
 |:--------|:------------|
 | **[Keylab](https://github.com/iinze0/keylab)** | Browser configurator for Attack Shark, Akko, Epomaker and other ROYUAN keyboards. Live at [iinze0.github.io/keylab](https://iinze0.github.io/keylab/). |
+| **[LocalPDF](https://github.com/iinze0/localpdf)** | Privacy-first PDF tools (merge, split, rotate) that run entirely in the browser. No uploads. |
+| **[WaveCalc](https://github.com/iinze0/wavecalc)** | Local antenna length & frequency calculator for Sub-GHz, Wi-Fi, and common RF bands. |
 | **[t-embed-cc1101-guide](https://github.com/iinze0/t-embed-cc1101-guide)** | Complete install, multi-firmware, update, and antenna guide for LilyGO T-Embed CC1101 / Plus. |
 | **[Apex](https://github.com/iinze0/Apex)** | Tiered Windows optimizer. Safe by default with Advanced/Extreme modes, restore points, and selective rollback. |
 | **[ACS](https://github.com/iinze0/ACS)** | Air Crack Station — terminal menu for authorized wireless lab work. Built with [Pakun](https://github.com/brazyqueso). |
-| **[iinze0.github.io](https://github.com/iinze0/iinze0.github.io)** | Live site for the T-Embed guide (install, remote, antennas). |
 
 ---
 
 ### Selected Projects
+
+<details>
+<summary><strong>Browser & Local Tools</strong></summary>
+
+| Project | Description |
+|:--------|:------------|
+| [LocalPDF](https://github.com/iinze0/localpdf) | Merge, split, and rotate PDFs entirely in the browser. No accounts or uploads. |
+| [WaveCalc](https://github.com/iinze0/wavecalc) | Clean antenna length and frequency calculator for Sub-GHz / RF work. |
+| [Keylab](https://github.com/iinze0/keylab) | Browser configurator for ROYUAN keyboards (remap, RGB, macros, actuation). |
+| [wootility-style-keyboard-config](https://github.com/iinze0/wootility-style-keyboard-config) | Wootility-style web UI prototype for ROYUAN / sharkfin keyboards. |
+
+</details>
+
+<details>
+<summary><strong>AI Agent Skills</strong></summary>
+
+| Project | Description |
+|:--------|:------------|
+| [forge-skills](https://github.com/iinze0/forge-skills) | Practical, battle-tested skills for AI coding agents (Claude Code, Cursor, Codex, Grok). |
+| [job-appeal-skills](https://github.com/iinze0/job-appeal-skills) | Production-grade agent skills focused on review, architecture, security, and shipping. |
+| [skill-creator](https://github.com/iinze0/skill-creator) | Create and improve skills for Grok AI agents, with validation and design patterns. |
+
+</details>
 
 <details>
 <summary><strong>Windows</strong></summary>
@@ -46,6 +71,9 @@ I build focused, usable tools — Windows utilities, Kali packages, keyboard con
 | [heavy](https://github.com/iinze0/heavy) | List largest folders on a drive |
 | [steam-cold](https://github.com/iinze0/steam-cold) | Find rarely played Steam games by disk size |
 | [steam-tools](https://github.com/iinze0/steam-tools) | Shelf, reclaim, and save backup utilities |
+| [shelf](https://github.com/iinze0/shelf) | List, size, and launch Steam + Epic games |
+| [steam-reclaim](https://github.com/iinze0/steam-reclaim) | Find leftover Steam folders and reclaim disk |
+| [steam-saves](https://github.com/iinze0/steam-saves) | Backup Steam Cloud caches and Proton saves |
 
 </details>
 
@@ -61,6 +89,7 @@ I build focused, usable tools — Windows utilities, Kali packages, keyboard con
 | [clip](https://github.com/iinze0/clip) | Shell | Clipboard access from terminal |
 | [serve](https://github.com/iinze0/serve) | Shell | Share a folder over HTTP |
 | [share-term](https://github.com/iinze0/share-term) | Shell | Shared live terminal over LAN |
+| [fang](https://github.com/iinze0/fang) | Shell | Notes for fang (redfang) Bluetooth discovery |
 
 </details>
 
@@ -70,7 +99,7 @@ I build focused, usable tools — Windows utilities, Kali packages, keyboard con
 | Project | Description |
 |:--------|:------------|
 | [t-embed-cc1101-guide](https://github.com/iinze0/t-embed-cc1101-guide) | Full T-Embed CC1101 / Plus guide |
-| [iinze0.github.io](https://github.com/iinze0/iinze0.github.io) | Live companion site |
+| [iinze0.github.io](https://github.com/iinze0/iinze0.github.io) | Live companion site for the guide |
 | [bruce-flipper-extras](https://github.com/iinze0/bruce-flipper-extras) | Index of extras for Bruce / Flipper-style ports |
 | [t-embed-signal-packs](https://github.com/iinze0/t-embed-signal-packs) | Curated index of Sub-GHz / IR / NFC packs |
 
@@ -84,7 +113,7 @@ I build focused, usable tools — Windows utilities, Kali packages, keyboard con
 `PowerShell` · `Shell` · `Python` · `C++` · `HTML/CSS/JS` · `GTK` · `Git` · `Debian packaging`
 
 **Domains**  
-Windows utilities · Kali packaging · ESP32 / Sub-GHz hardware · Keyboard configurators · Practical tooling
+Windows utilities · Kali packaging · ESP32 / Sub-GHz · Keyboard configurators · Privacy-first browser tools · AI agent skills
 
 ---
 
