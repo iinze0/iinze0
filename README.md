@@ -22,6 +22,8 @@ I build focused, usable tools — Windows utilities, Kali packages, keyboard con
 - ESP32 / T-Embed hardware & RF guides
 - Browser-based tools (Keylab, PDF, antenna calculator)
 - AI agent skills
+- Claude Code plugins & MCP servers
+- Office and workflow tools
 
 ---
 
@@ -60,6 +62,42 @@ I build focused, usable tools — Windows utilities, Kali packages, keyboard con
 | [forge-skills](https://github.com/iinze0/forge-skills) | Practical, battle-tested skills for AI coding agents (Claude Code, Cursor, Codex, Grok). |
 | [job-appeal-skills](https://github.com/iinze0/job-appeal-skills) | Production-grade agent skills focused on review, architecture, security, and shipping. |
 | [skill-creator](https://github.com/iinze0/skill-creator) | Create and improve skills for Grok AI agents, with validation and design patterns. |
+| [grok-controls-skills](https://github.com/iinze0/grok-controls-skills) | Grok skills for system controls (Linux, Android, iOS, VS Code, Git, Docker, network, audio). |
+| [windows-controls-skill](https://github.com/iinze0/windows-controls-skill) | Grok skill for Windows controls, shortcuts, Settings paths, and PowerShell automation. |
+| [ai-skill-code-reviewer](https://github.com/iinze0/ai-skill-code-reviewer) | Code review: style, bugs, security, performance. |
+| [ai-skill-sql-helper](https://github.com/iinze0/ai-skill-sql-helper) | Write, optimize, debug, and explain SQL. |
+| [ai-skill-prompt-optimizer](https://github.com/iinze0/ai-skill-prompt-optimizer) | Refine prompts for better model output. |
+| [ai-skill-bug-reproducer](https://github.com/iinze0/ai-skill-bug-reproducer) | Reproduce, isolate, and document bugs. |
+| [ai-skill-api-docs-writer](https://github.com/iinze0/ai-skill-api-docs-writer) | Generate API docs from code or OpenAPI specs. |
+| [ai-skill-meeting-summarizer](https://github.com/iinze0/ai-skill-meeting-summarizer) | Meeting notes into summaries and action items. |
+| [ai-skill-nordic-news](https://github.com/iinze0/ai-skill-nordic-news) | Norway and Finland news summaries with impact analysis. |
+
+</details>
+
+<details>
+<summary><strong>Claude Code & MCP</strong></summary>
+
+| Project | Description |
+|:--------|:------------|
+| [proton-mail-mcp](https://github.com/iinze0/proton-mail-mcp) | Unofficial Proton Mail MCP server and Claude Code plugin via Proton Mail Bridge (list, search, read, reply, send). |
+
+</details>
+
+<details>
+<summary><strong>Office & Workflow Tools</strong></summary>
+
+| Project | Description |
+|:--------|:------------|
+| [invoiceextract](https://github.com/iinze0/invoiceextract) | In-browser PDF invoice and receipt extractor, exports CSV. |
+| [shottable](https://github.com/iinze0/shottable) | Screenshot of a table into an editable grid + CSV, OCR in the browser. |
+| [listclean](https://github.com/iinze0/listclean) | Clean pasted lists into names, phones, emails, dates. |
+| [matchledger](https://github.com/iinze0/matchledger) | PO / invoice / payment matcher. |
+| [weeksheet](https://github.com/iinze0/weeksheet) | One place for weekly numbers across dashboards. |
+| [syncsheet](https://github.com/iinze0/syncsheet) | Checklist for updating the same item in several places. |
+| [portalhelper](https://github.com/iinze0/portalhelper) | Checklist for repetitive vendor-portal tasks. |
+| [meetnotes](https://github.com/iinze0/meetnotes) | Meeting notes into action items and a follow-up email. |
+| [shiplog](https://github.com/iinze0/shiplog) | Git log into a plain "what I shipped" post. |
+| [filename](https://github.com/iinze0/filename) | Bulk rename preview and bash script generator. |
 
 </details>
 
