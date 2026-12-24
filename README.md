@@ -11,7 +11,7 @@
 
 Hi, I'm iinze0. When something annoys me, I usually build a tool for it.<br />
 Windows tweaks, Kali packages, keyboard software, ESP32 hardware and apps that run right in your browser.<br />
-Mostly solo, sometimes with friends (ACS is a team-up with <a href="https://github.com/brazyqueso">Pakun</a>). Based in Finland.
+Mostly solo, sometimes with friends (ACS is a team-up with <a href="https://github.com/brazyqueso">Pakun</a>).
 
 <img src="assets/head-featured.svg" width="100%" alt="Featured" />
 
@@ -54,7 +54,7 @@ Mostly solo, sometimes with friends (ACS is a team-up with <a href="https://gith
 | [ai-skill-bug-reproducer](https://github.com/iinze0/ai-skill-bug-reproducer) | Pin a bug down and write it up. |
 | [ai-skill-api-docs-writer](https://github.com/iinze0/ai-skill-api-docs-writer) | API docs straight from code or OpenAPI specs. |
 | [ai-skill-meeting-summarizer](https://github.com/iinze0/ai-skill-meeting-summarizer) | Long meetings, short notes and clear actions. |
-| [ai-skill-nordic-news](https://github.com/iinze0/ai-skill-nordic-news) | News from Norway and Finland, and why it matters. |
+| [ai-skill-nordic-news](https://github.com/iinze0/ai-skill-nordic-news) | Regional news summaries, and why they matter. |
 
 </details>
 
