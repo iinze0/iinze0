@@ -4,10 +4,10 @@
 
 ### Building practical tools for Windows, Kali, hardware, and the browser
 
-<a href="https://iinze0.github.io"><img src="https://img.shields.io/badge/Website-07090c?style=for-the-badge&labelColor=07090c" alt="Website" /></a>
-<a href="https://iinze0.github.io/keylab/"><img src="https://img.shields.io/badge/Keylab-07090c?style=for-the-badge&labelColor=07090c" alt="Keylab" /></a>
-<a href="https://iinze0.github.io/localpdf/"><img src="https://img.shields.io/badge/LocalPDF-07090c?style=for-the-badge&labelColor=07090c" alt="LocalPDF" /></a>
-<a href="https://iinze0.github.io/wavecalc/"><img src="https://img.shields.io/badge/WaveCalc-07090c?style=for-the-badge&labelColor=07090c" alt="WaveCalc" /></a>
+<a href="https://iinze0.github.io"><img src="https://img.shields.io/badge/Website-7c3aed?style=for-the-badge&labelColor=7c3aed" alt="Website" /></a>
+<a href="https://iinze0.github.io/keylab/"><img src="https://img.shields.io/badge/Keylab-7c3aed?style=for-the-badge&labelColor=7c3aed" alt="Keylab" /></a>
+<a href="https://iinze0.github.io/localpdf/"><img src="https://img.shields.io/badge/LocalPDF-7c3aed?style=for-the-badge&labelColor=7c3aed" alt="LocalPDF" /></a>
+<a href="https://iinze0.github.io/wavecalc/"><img src="https://img.shields.io/badge/WaveCalc-7c3aed?style=for-the-badge&labelColor=7c3aed" alt="WaveCalc" /></a>
 
 I build focused, usable tools: Windows utilities, Kali packages, keyboard configurators, hardware guides and privacy-first browser tools.<br />
 Some projects are solo, others are collaborations (notably ACS with <a href="https://github.com/brazyqueso">Pakun</a>). Based in Finland.
