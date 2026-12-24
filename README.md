@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/iinze0/iinze0/main/assets/iinze0-banner.svg?v=5" width="100%" alt="iinze0" />
+<img src="assets/banner-purple.svg" width="100%" alt="iinze0: Windows, Kali and hardware tools" />
 
 ### Building practical tools for Windows, Kali, hardware, and the browser
 
