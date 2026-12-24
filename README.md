@@ -4,43 +4,26 @@
 
 ### Building practical tools for Windows, Kali, hardware, and the browser
 
-[![Website](https://img.shields.io/badge/Website-iinze0.github.io-0F0F0F?style=flat-square&logo=githubpages&logoColor=white)](https://iinze0.github.io)
-[![Keylab](https://img.shields.io/badge/Keylab-Live-0F0F0F?style=flat-square)](https://iinze0.github.io/keylab/)
-[![LocalPDF](https://img.shields.io/badge/LocalPDF-Live-0F0F0F?style=flat-square)](https://iinze0.github.io/localpdf/)
-[![WaveCalc](https://img.shields.io/badge/WaveCalc-Live-0F0F0F?style=flat-square)](https://iinze0.github.io/wavecalc/)
-[![Location](https://img.shields.io/badge/Location-Finland-0F0F0F?style=flat-square)](https://github.com/iinze0)
+<a href="https://iinze0.github.io"><img src="https://img.shields.io/badge/Website-07090c?style=for-the-badge&labelColor=07090c" alt="Website" /></a>
+<a href="https://iinze0.github.io/keylab/"><img src="https://img.shields.io/badge/Keylab-07090c?style=for-the-badge&labelColor=07090c" alt="Keylab" /></a>
+<a href="https://iinze0.github.io/localpdf/"><img src="https://img.shields.io/badge/LocalPDF-07090c?style=for-the-badge&labelColor=07090c" alt="LocalPDF" /></a>
+<a href="https://iinze0.github.io/wavecalc/"><img src="https://img.shields.io/badge/WaveCalc-07090c?style=for-the-badge&labelColor=07090c" alt="WaveCalc" /></a>
+
+I build focused, usable tools: Windows utilities, Kali packages, keyboard configurators, hardware guides and privacy-first browser tools.<br />
+Some projects are solo, others are collaborations (notably ACS with <a href="https://github.com/brazyqueso">Pakun</a>). Based in Finland.
+
+<img src="assets/head-featured.svg" width="100%" alt="Featured" />
+
+<a href="https://github.com/iinze0/keylab"><img src="assets/card-keylab.svg" width="49%" alt="Keylab: Browser configurator for Attack Shark, Akko, Epomaker and other ROYUAN keyboards" /></a>
+<a href="https://github.com/iinze0/localpdf"><img src="assets/card-localpdf.svg" width="49%" alt="LocalPDF: Merge, split and rotate PDFs, entirely in your browser" /></a>
+<a href="https://github.com/iinze0/wavecalc"><img src="assets/card-wavecalc.svg" width="49%" alt="WaveCalc: Antenna length and frequency calculator for Sub-GHz / RF work" /></a>
+<a href="https://github.com/iinze0/t-embed-cc1101-guide"><img src="assets/card-t-embed.svg" width="49%" alt="T-Embed Guide: Install, multi-firmware, update and antenna guide for LilyGO T-Embed CC1101 / Plus" /></a>
+<a href="https://github.com/iinze0/Apex"><img src="assets/card-apex.svg" width="49%" alt="Apex: Tiered Windows optimizer with restore points and selective rollback" /></a>
+<a href="https://github.com/iinze0/ACS"><img src="assets/card-acs.svg" width="49%" alt="ACS: Air Crack Station: terminal menu for authorized wireless lab work, with Pakun" /></a>
+
+<img src="assets/head-more.svg" width="100%" alt="All projects" />
 
 </div>
-
----
-
-I build focused, usable tools — Windows utilities, Kali packages, keyboard configurators, hardware guides, and privacy-first browser tools. Some projects are solo; others are collaborations (notably ACS with [Pakun](https://github.com/brazyqueso)).
-
-**Focus areas**
-- Windows system utilities & optimizers
-- Kali / security tooling (authorized lab use)
-- ESP32 / T-Embed hardware & RF guides
-- Browser-based tools (Keylab, PDF, antenna calculator)
-- AI agent skills
-- Claude Code plugins & MCP servers
-- Office and workflow tools
-
----
-
-### Featured Work
-
-| Project | Description |
-|:--------|:------------|
-| **[Keylab](https://github.com/iinze0/keylab)** | Browser configurator for Attack Shark, Akko, Epomaker and other ROYUAN keyboards. Live at [iinze0.github.io/keylab](https://iinze0.github.io/keylab/). |
-| **[LocalPDF](https://github.com/iinze0/localpdf)** | Privacy-first PDF tools (merge, split, rotate). Live: [iinze0.github.io/localpdf](https://iinze0.github.io/localpdf/) |
-| **[WaveCalc](https://github.com/iinze0/wavecalc)** | Local antenna length & frequency calculator for Sub-GHz / RF. Live: [iinze0.github.io/wavecalc](https://iinze0.github.io/wavecalc/) |
-| **[t-embed-cc1101-guide](https://github.com/iinze0/t-embed-cc1101-guide)** | Complete install, multi-firmware, update, and antenna guide for LilyGO T-Embed CC1101 / Plus. |
-| **[Apex](https://github.com/iinze0/Apex)** | Tiered Windows optimizer. Safe by default with Advanced/Extreme modes, restore points, and selective rollback. |
-| **[ACS](https://github.com/iinze0/ACS)** | Air Crack Station — terminal menu for authorized wireless lab work. Built with [Pakun](https://github.com/brazyqueso). |
-
----
-
-### Selected Projects
 
 <details>
 <summary><strong>Browser & Local Tools</strong></summary>
@@ -145,22 +128,10 @@ I build focused, usable tools — Windows utilities, Kali packages, keyboard con
 
 </details>
 
----
-
-### Stack
-
-**Languages & Tools**  
-`PowerShell` · `Shell` · `Python` · `C++` · `HTML/CSS/JS` · `GTK` · `Git` · `Debian packaging`
-
-**Domains**  
-Windows utilities · Kali packaging · ESP32 / Sub-GHz · Keyboard configurators · Privacy-first browser tools · AI agent skills
-
----
-
 <div align="center">
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=iinze0&show_icons=true&theme=transparent&hide_border=true&title_color=0F0F0F&icon_color=0F0F0F&text_color=333333&bg_color=00000000)](https://github.com/iinze0)
+<img src="assets/head-stack.svg" width="100%" alt="Stack" />
 
-**[iinze0.github.io](https://iinze0.github.io)** · **[Keylab](https://iinze0.github.io/keylab/)** · **[LocalPDF](https://iinze0.github.io/localpdf/)** · **[WaveCalc](https://iinze0.github.io/wavecalc/)**
+<img src="assets/stack.svg" width="100%" alt="PowerShell, Shell, Python, C++, HTML/CSS/JS, GTK, Git, Debian packaging, Claude Code, MCP" />
 
 </div>
